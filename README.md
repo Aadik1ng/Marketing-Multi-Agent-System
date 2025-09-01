@@ -343,14 +343,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Support
-
-- **📧 Email**: [your-email@domain.com]
-- **🐛 Issues**: [GitHub Issues](https://github.com/Aadik1ng/Marketing-Multi-Agent-System/issues)
-- **💬 Discussions**: [GitHub Discussions](https://github.com/Aadik1ng/Marketing-Multi-Agent-System/discussions)
-
----
-
 <div align="center">
   
 **⭐ If you find this project helpful, please give it a star! ⭐**
