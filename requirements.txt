@@ -1,0 +1,17 @@
+google-generativeai
+pandas
+numpy
+python-dotenv
+fastapi
+uvicorn
+websockets
+aiofiles
+pydantic
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+asyncio-mqtt
+redis
+celery
